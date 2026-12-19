@@ -13,6 +13,7 @@ To write a Python program to read a string from the user and then print it.
       print(men_steepped_on_the_moon)
 
 ## Output
-      enter a value: 12
-      12
+<img width="428" height="255" alt="image" src="https://github.com/user-attachments/assets/447c7e9d-47af-4db8-aeed-a7c097666f80" />
+
 ## Result
+### successfully wrote the python program that read an input from the user and print it
