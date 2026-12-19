@@ -20,9 +20,7 @@ To write a Python program that reads two integers, creates a complex number usin
       print(x.imag)
 
 ## Output
-      a=1
-      b=2
-      x=1+2i
-      x.real=1
-      x.imag=2
+<img width="580" height="382" alt="image" src="https://github.com/user-attachments/assets/556cc31b-e83c-4d23-bb68-c7adcc2a9c48" />
+
 ## Result
+Successfully wrote a Python program that reads two integers, creates a complex number using them, and then prints the complex number along with its real and imaginary parts.
